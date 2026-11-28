@@ -54,7 +54,7 @@ Public services handle personal information, so the basics deserve explicit atte
 
 A small office earns digital credibility the same way it earns any other kind: residents submit once, receive a reference number, watch progress, and get a decision. A team that builds in this order can hold that standard on a budget it actually has.
 
-*By KINGAIWORK LLC · Technical support by [kingai.work](https://kingai.work)*
+*By KINGAIWORK LLC · Technical support by kingai.work*
 
 ---
 
@@ -113,4 +113,4 @@ A small office earns digital credibility the same way it earns any other kind: r
 
 小办公室赢得数字信任的方式，和赢得其他信任一样：居民提交一次，拿到编号，看得见进度，等得到决定。按这个顺序建起来的小团队，用自己承受得起的预算，就能把这套体验稳稳做出来。
 
-*KINGAIWORK LLC 出品 · 由 [kingai.work](https://kingai.work) 提供技术支持*
+*KINGAIWORK LLC 出品 · 由 kingai.work 提供技术支持*
