@@ -3,6 +3,7 @@
 Premium, original technical notes from KINGAIWORK LLC, in English and Chinese: AI automation, intelligent websites, business systems, and keeping them running. New pieces are published daily.
 高级原创技术专栏 · 中英双语：AI 自动化、智慧网站、业务系统与持续运营。每日更新。
 
+- 2026-11-29 · [Content That Compounds: Publishing Business Know-How in the Open｜会复利的内容：把企业经验公开写出来](2026-11-29-content-that-compounds-business-know-how.md)
 - 2026-11-28 · [Public-Sector Digital Services on a Small Budget: One Front Door, Clear Forms, and Visible Status｜小预算办好公共服务数字化：一个入口、清楚的表单、可查的进度](2026-11-28-public-sector-digital-services-small-budget.md)
 - 2026-11-27 · [Logging Hygiene for Small Platforms: What to Record, What to Keep Out, and How Long to Keep It｜小平台的日志卫生：记什么、什么不进日志、留多久](2026-11-27-operations-logging-hygiene-small-platforms.md)
 - 2026-11-26 · [Role-Based Access Control for Small Business Systems: Permissions Before Features｜小企业系统的角色权限管理：先定权限，再加功能](2026-11-26-role-based-access-control-small-business.md)
