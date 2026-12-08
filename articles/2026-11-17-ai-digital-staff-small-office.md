@@ -16,7 +16,7 @@ The safest first tasks share three traits. The input arrives in a predictable fo
 | Assembling a weekly report from existing files | Figures and status lines already exist in spreadsheets or calendars | Confirm sources are current before the report goes out |
 | Answering frequent website questions from an approved knowledge base | Questions repeat, and approved answers can be reused with little variation | Review unanswered questions weekly and update the knowledge base |
 
-Website questions deserve a note. A public site built as static pages can still carry a small assistant for routine questions, with dynamic services attached only where needed. We covered that layout in [Static-first: why most small-business websites don't need a server](2026-11-16-static-first-websites.md). The assistant should use approved material and hand off to a person when a visitor asks about an individual order, a quotation, or a complaint.
+Website questions deserve a note. A public site built as static pages can still carry a small assistant for routine questions, with dynamic services attached only where needed. We covered that layout in [Static-first: when a small-business website can stay static](2026-11-16-static-first-websites.md). The assistant should use approved material and hand off to a person when a visitor asks about an individual order, a quotation, or a complaint.
 
 ## A handover test you can run in one meeting
 
