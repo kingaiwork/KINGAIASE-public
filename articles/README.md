@@ -3,6 +3,7 @@
 Premium, original technical notes from KINGAIWORK LLC, in English and Chinese: AI automation, intelligent websites, business systems, and keeping them running. New pieces are published daily.
 高级原创技术专栏 · 中英双语：AI 自动化、智慧网站、业务系统与持续运营。每日更新。
 
+- 2026-12-08 · [Handover Notes That Work: Writing a Process a Colleague Can Run Cold｜真正管用的交接笔记：把流程写成同事拿起就能执行的操作说明](2026-12-08-handover-notes-process-colleague-run-cold.md)
 - 2026-12-05 · [The Fifteen-Minute Weekly Check: A Lightweight Operations Review for a Business Website｜每周十五分钟检查：企业网站的轻量运营复盘](2026-12-05-weekly-operations-review-business-website.md)
 - 2026-12-04 · [AI Search Visibility Check: A Monthly Routine to See Whether AI Assistants Mention Your Business｜AI 搜索可见度月度检查：小团队如何确认 AI 助手有没有提到你的企业](2026-12-04-ai-search-visibility-monthly-check.md)
 - 2026-12-03 · [Plain-Language Service Pages: Writing What a Service Includes, Step by Step｜服务页面用大白话写清：一项服务到底包含什么，一步一步写](2026-12-03-plain-language-service-pages.md)
