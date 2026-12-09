@@ -3,6 +3,7 @@
 Premium, original technical notes from KINGAIWORK LLC, in English and Chinese: AI automation, intelligent websites, business systems, and keeping them running. New pieces are published daily.
 高级原创技术专栏 · 中英双语：AI 自动化、智慧网站、业务系统与持续运营。每日更新。
 
+- 2026-12-03 · [Plain-Language Service Pages: Writing What a Service Includes, Step by Step｜服务页面用大白话写清：一项服务到底包含什么，一步一步写](2026-12-03-plain-language-service-pages.md)
 - 2026-12-02 · [Vendor Account Register: Tracking Trials, Renewals, and Access in One Place｜供应商账户登记册：把试用、续费与访问权限记在一处](2026-12-02-vendor-account-register-trials-renewals.md)
 - 2026-12-01 · [AI Customer Support Escalation Rules: When a Chatbot Should Hand Off to a Person｜AI 客服升级转人工规则：聊天机器人何时应当交棒](2026-12-01-ai-customer-support-escalation-rules.md)
 - 2026-11-30 · [Retire the Shared Password: A One-Week Access Cleanup for Small Teams｜告别共用密码：小团队用一周完成访问权限清理](2026-11-30-shared-password-access-cleanup.md)
