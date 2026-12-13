@@ -3,6 +3,7 @@
 Premium, original technical notes from KINGAIWORK LLC, in English and Chinese: AI automation, intelligent websites, business systems, and keeping them running. New pieces are published daily.
 高级原创技术专栏 · 中英双语：AI 自动化、智慧网站、业务系统与持续运营。每日更新。
 
+- 2026-12-11 · [Website Incident Note: What to Write Down While a Problem Is Still Fresh｜网站故障记录：问题还新鲜时，一页纸该记什么](2026-12-11-website-incident-note-one-page.md)
 - 2026-12-10 · [Service Page Updates: A Triage for Aging Pages Before Any Rewrite｜服务页面更新：重写之前先给老页面分诊](2026-12-10-service-page-updates-aging-pages-triage.md)
 - 2026-12-09 · [Before You Sign Up: A Pre-Flight Check for a New Business Tool, Covering Data, Access, and Exit Terms｜订阅新工具之前：先过一遍数据、权限与退出条款的预检清单](2026-12-09-pre-flight-check-new-business-tool.md)
 - 2026-12-08 · [Handover Notes That Work: Writing a Process a Colleague Can Run Cold｜真正管用的交接笔记：把流程写成同事拿起就能执行的操作说明](2026-12-08-handover-notes-process-colleague-run-cold.md)
