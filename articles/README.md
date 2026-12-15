@@ -3,6 +3,7 @@
 Premium, original technical notes from KINGAIWORK LLC, in English and Chinese: AI automation, intelligent websites, business systems, and keeping them running. New pieces are published daily.
 高级原创技术专栏 · 中英双语：AI 自动化、智慧网站、业务系统与持续运营。每日更新。
 
+- 2026-12-15 · [Business Help Pages: Writing Support Answers Customers Can Follow｜企业帮助页面：把支持答复写成客户能照着做的说明](2026-12-15-business-help-pages-support-answers.md)
 - 2026-12-14 · [Domain and Certificate Renewal Calendar: Keeping Renewal Dates Current With Simple Checks｜域名与证书续期日历：用简单检查让到期日保持更新](2026-12-14-domain-certificate-renewal-calendar.md)
 - 2026-12-13 · [Approved Facts for AI Search Visibility: Marking What Assistants May Quote｜AI 搜索可见度与核准事实：标明哪些说法可以被引用](2026-12-13-approved-facts-ai-search-visibility.md)
 - 2026-12-12 · [Website Form Design: Field Order, Labels, and Error Messages That Help People Finish｜网站表单设计：字段顺序、标签与能帮人填完的报错提示](2026-12-12-website-form-design-field-order-labels-errors.md)
