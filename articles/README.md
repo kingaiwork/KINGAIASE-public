@@ -3,6 +3,7 @@
 Premium, original technical notes from KINGAIWORK LLC, in English and Chinese: AI automation, intelligent websites, business systems, and keeping them running. New pieces are published daily.
 高级原创技术专栏 · 中英双语：AI 自动化、智慧网站、业务系统与持续运营。每日更新。
 
+- 2026-12-17 · [Website Migration Checklist: Inventory, Redirects, and Checks Before Switch-Over｜网站迁移清单：盘点、跳转与切换前检查](2026-12-17-website-migration-checklist-inventory-redirects-switch-over.md)
 - 2026-12-16 · [Static Pages, Dynamic Data: What a Small Business Website Actually Needs to Run｜静态页面与动态数据：小企业网站到底需要运行什么](2026-12-16-static-pages-dynamic-data-small-business-website.md)
 - 2026-12-15 · [Business Help Pages: Writing Support Answers Customers Can Follow｜企业帮助页面：把支持答复写成客户能照着做的说明](2026-12-15-business-help-pages-support-answers.md)
 - 2026-12-14 · [Domain and Certificate Renewal Calendar: Keeping Renewal Dates Current With Simple Checks｜域名与证书续期日历：用简单检查让到期日保持更新](2026-12-14-domain-certificate-renewal-calendar.md)
