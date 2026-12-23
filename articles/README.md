@@ -3,6 +3,7 @@
 Premium, original technical notes from KINGAIWORK LLC, in English and Chinese: AI automation, intelligent websites, business systems, and keeping them running. New pieces are published daily.
 高级原创技术专栏 · 中英双语：AI 自动化、智慧网站、业务系统与持续运营。每日更新。
 
+- 2026-12-23 · [Choosing a Domain Name a Business Can Keep: Spelling, Length, and Checks Before Registering｜选一个能长期用的域名：拼写、长度与注册前检查](2026-12-23-choosing-a-domain-name-business-can-keep.md)
 - 2026-12-22 · [Offboarding Checklist for Small Teams: Accounts, Files, and Handovers When a Team Member Leaves｜小团队离职交接清单：成员离开时，账户、文件与工作怎么交](2026-12-22-offboarding-checklist-accounts-files-handovers.md)
 - 2026-12-21 · [Written Scope Before Payment: What a Small Website Order Should Confirm in Writing｜付款前先把范围写下来：小企业网站订单应当书面确认什么](2026-12-21-written-scope-before-payment-small-website-order.md)
 - 2026-12-17 · [Website Migration Checklist: Inventory, Redirects, and Checks Before Switch-Over｜网站迁移清单：盘点、跳转与切换前检查](2026-12-17-website-migration-checklist-inventory-redirects-switch-over.md)
