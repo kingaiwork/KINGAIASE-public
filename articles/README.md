@@ -3,6 +3,7 @@
 Premium, original technical notes from KINGAIWORK LLC, in English and Chinese: AI automation, intelligent websites, business systems, and keeping them running. New pieces are published daily.
 高级原创技术专栏 · 中英双语：AI 自动化、智慧网站、业务系统与持续运营。每日更新。
 
+- 2026-12-26 · [Website Change Log: Recording Edits So Support Can Answer What Changed and When｜网站变更记录：把每次改动记下来，客服能答清改了什么、何时改的](2026-12-26-website-change-log-support-record.md)
 - 2026-12-25 · [Customer Search Terms as Page Headings: Using Inquiry Wording Without Keyword Stuffing｜把客户的搜索词写进页面标题：用询盘原话做标题，不堆砌关键词](2026-12-25-customer-search-terms-page-headings.md)
 - 2026-12-24 · [AI Search Visibility Needs Sources: Keeping a Dated Fact Sheet Behind Your Public Pages｜AI 搜索可见度需要出处：为公开页面备一份带日期的事实表](2026-12-24-ai-search-visibility-dated-fact-sheet.md)
 - 2026-12-23 · [Choosing a Domain Name a Business Can Keep: Spelling, Length, and Checks Before Registering｜选一个能长期用的域名：拼写、长度与注册前检查](2026-12-23-choosing-a-domain-name-business-can-keep.md)
