@@ -3,6 +3,7 @@
 Premium, original technical notes from KINGAIWORK LLC, in English and Chinese: AI automation, intelligent websites, business systems, and keeping them running. New pieces are published daily.
 高级原创技术专栏 · 中英双语：AI 自动化、智慧网站、业务系统与持续运营。每日更新。
 
+- 2026-12-28 · [AI-Drafted Reply Review: Checks a Small Team Runs Before a Message Reaches a Customer｜AI 草稿回复审核：消息发给客户之前，小团队要过的几道检查](2026-12-28-ai-drafted-reply-review-checks.md)
 - 2026-12-27 · [Booking Flow Confirmation: What a Customer Should See Before and After Submitting a Request｜预约流程确认：客户提交请求前后，应当看到什么](2026-12-27-booking-flow-confirmation-customer-request.md)
 - 2026-12-26 · [Website Change Log: Recording Edits So Support Can Answer What Changed and When｜网站变更记录：把每次改动记下来，客服能答清改了什么、何时改的](2026-12-26-website-change-log-support-record.md)
 - 2026-12-25 · [Customer Search Terms as Page Headings: Using Inquiry Wording Without Keyword Stuffing｜把客户的搜索词写进页面标题：用询盘原话做标题，不堆砌关键词](2026-12-25-customer-search-terms-page-headings.md)
