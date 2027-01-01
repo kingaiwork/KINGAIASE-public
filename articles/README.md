@@ -3,6 +3,7 @@
 Premium, original technical notes from KINGAIWORK LLC, in English and Chinese: AI automation, intelligent websites, business systems, and keeping them running. New pieces are published daily.
 高级原创技术专栏 · 中英双语：AI 自动化、智慧网站、业务系统与持续运营。每日更新。
 
+- 2027-01-01 · [Holiday Opening Hours Synchronization: Syncing Seasonal Hours Across Your Website, Map Listings, and Social Profiles｜节假日营业时间一次同步：网站、地图收录与社交主页同时改齐](2027-01-01-holiday-opening-hours-sync-website-maps-social.md)
 - 2026-12-31 · [Website Media Library Management: Naming, Sizing, and Describing Images So a Website Stays Manageable｜管好媒体库：图片的命名、尺寸与说明文字如何让网站长期好维护](2026-12-31-website-media-library-image-naming-sizing-alt-text.md)
 - 2026-12-30 · [Website Second Language: Which Pages to Translate First and How to Keep Both Versions in Step｜网站加第二种语言：先译哪些页面，以及双语版本如何同步更新](2026-12-30-website-second-language-translation-priority-sync.md)
 - 2026-12-29 · [Website Page Speed Check: Finding What Slows a Page Down, One Page at a Time｜网站页面速度检查：一页一页找出页面变慢的原因](2026-12-29-website-page-speed-check-slow-page-causes.md)
